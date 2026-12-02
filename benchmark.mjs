@@ -1,0 +1,1 @@
+import {bench,pulse,maskedPredict,selftest} from './core.mjs'; const r=maskedPredict(pulse(1),pulse(2)); console.log(JSON.stringify({scope:'synthetic only',assertions:selftest(),pulse:{lag:r.lag,mse:r.mse,baselineMse:r.baselineMse,maskedFrames:r.n},withTone:bench(true),withoutTone:bench(false)},null,2));
